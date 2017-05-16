@@ -18,3 +18,10 @@ https://itunes.apple.com/app/touchosc/id288120394
 
 
 ## Step 2: Download the Free TouchOSC Layout Editor
+Next, you will need to download the layout editor. Even if you plan on using a pre-made layout instead of creating your own, you still need to use it because it's the only way to send layouts to the ToucOSC app. The editor is a Java application, so it will run any operating system including any Linux distro. Obviously, make sure you have the Java run-time for your platform installed prior to running the application.
+
+Download the version of the editor for your OS from the developers website/product page and scroll to the bottom in the *downloads* section:
+
+https://hexler.net/software/touchosc
+
+## Step 3:
