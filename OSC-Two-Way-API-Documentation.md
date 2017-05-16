@@ -1,5 +1,5 @@
 # Two-Way OSC API Documentation
-The following is a list of open sound control messages that an OSC client can send to manipulate the soundboard into doing various things. Also, a list of open sound control messages sent by CasterSoundboard to the update OSC client.
+The following is a list of open sound control messages that an OSC client can send to manipulate the soundboard into doing various things. Also, a list of open sound control messages sent by CasterSoundboard to the update OSC client's user interface.
 
 ## Definitions
 * `<player-name>`:= Name of player on the **currently** selected and active **soundboard tab**.
