@@ -39,3 +39,10 @@ Here's the manual for the iOS/Android App:
 
 https://hexler.net/pub/touchosc/touchosc-manual-v1-1.pdf
 
+## Step 4: Creating a Layout
+Now that you know, more or less, how to use editor, I will show you how what UI elements to use and how to configure them to work with CasterSoundboard. It's **strongly** recommended that you read the documentation for the OSC two-way api, so you can more easily follow along with the next part of the guide:
+
+https://github.com/JupiterBroadcasting/CasterSoundboard/wiki/OSC-Two-Way-API-Documentation
+
+### Controlling Playback Behavior
+In order to create buttons that 
