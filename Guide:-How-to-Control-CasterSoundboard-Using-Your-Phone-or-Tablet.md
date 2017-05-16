@@ -129,3 +129,95 @@ To turn looping on or off on a particular player, you need to add a **Toggle But
 /cbp/<player-name>/m/l_s
 ```
 Repeat for each of the players
+
+### Display play-state of player
+Add a **Label V** to layout.
+
+
+**OSC address:**
+```
+/cbp/<player-name>/m/label/p_s
+```
+Repeat for each of the players
+
+### Display track title of player
+Add a **Label V** to layout.
+
+
+**OSC address:**
+```
+/cbp/<player-name>/m/label/tr_name
+```
+Repeat for each of the players
+
+### Display track position and time remaining of player
+Add a **Label V** to layout.
+
+
+**OSC address:**
+```
+/cbp/<player-name>/m/label/time
+```
+Repeat for each of the players
+
+### Stop all soundboards at once
+Add a **Push Button** to layout.
+
+**OSC address:**
+```
+/glo/m/all_p_s/stop
+```
+
+### Toggle audio ducking
+Add a **Toggle Button** to layout.
+
+**OSC address:**
+```
+/glo/m/audio_d_s
+```
+
+### Switch to next tab
+Add a **Push Button** to layout.
+
+**OSC address:**
+```
+/glo/m/current_tab/next
+```
+
+### Switch to previous tab
+Add a **Push Button** to layout.
+
+**OSC address:**
+```
+/glo/m/current_tab/prev
+```
+
+### Display current tab name
+Add a **Label V** to layout.
+
+**OSC address:**
+```
+/glo/m/label/tab_name
+```
+
+### Force CasterSoundboard to update your UI
+Add a **Push Button** to layout.
+
+**OSC address:**
+```
+/glo/sync
+```
+## Step 5: Adding Your Layout to Your Device
+Once you have finished creating your layout, or if using a pre-made one, start-up the sync server in the editor.
+
+![](http://i.imgur.com/4Aq2Xye.png)
+
+Then go open TouchOSC on your phone or tablet and download it from your editor server.
+
+It's much easier to see it done in a video, so please watch this YouTube video to see how to sync your layout to your device:
+
+https://www.youtube.com/watch?v=VrTyyfZIkB8
+
+
+## Step 6: Starting up the OSC server in CasterSoundboard
+Finally, you need to start the OSC server in CasterSoundboard
