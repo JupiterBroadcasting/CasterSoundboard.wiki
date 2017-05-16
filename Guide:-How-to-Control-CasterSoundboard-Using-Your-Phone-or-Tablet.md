@@ -220,4 +220,32 @@ https://www.youtube.com/watch?v=VrTyyfZIkB8
 
 
 ## Step 6: Starting up the OSC server in CasterSoundboard
-Finally, you need to start the OSC server in CasterSoundboard
+Finally, you need to start the OSC server in CasterSoundboard. In the top toolbar in CasterSoundboard, click the button with the icon of a piano on it to open the server configuration dialog.
+
+![](http://i.imgur.com/VuXKcpW.png) 
+
+Will be greeted with this dialog screen:
+
+![](http://i.imgur.com/uE22s8g.png)
+
+Under the section called **Outbound Traffic**, enter the **IP Address** of your device running TouchOSC. Then enter the **Port Number** of the device running TouchOSC where CasterSoundboard can send OSC messages to. The default port is set to 9000.
+
+Under the **Inbound Traffic** section, CasterSoundboard's server IP address is listed to the left and it's **Port** number is listed on the right. The default is port 5051. Change the port number if port 5051 is already in use. Then start the server by pressing the start button.
+
+In the TouchOSC app under it's settings enter CasterSoundboard's IP and Port number.
+
+Once you have done all this, you should be able to control CasterSoundboard via the app.
+
+## Final Remarks
+
+As you can see, it's a lot of work to create layouts, so wouldn't it be nice if a layout already existed for your device? If you would like to contribute a layout, please make a pull request with your layout placed in the **TouchOSC-Layouts** folder of the repository. Please name the layout according to the device it's for or the screen resolution it's designed work with, followed by your name or some nick-name.
+
+**Example Filenames**
+```
+1280x800_some_due.touchosc
+```
+```
+iPhone6s_john_doe.touchosc
+```
+
+If you have any questions, please feel free to use the issue tracker in the repo.
