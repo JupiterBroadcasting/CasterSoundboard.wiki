@@ -70,7 +70,6 @@ Stop a sound.
 ```
 ---
 Toggle looping a sound.
-Stop a sound:
 
 **ADDRESS**
 ```
