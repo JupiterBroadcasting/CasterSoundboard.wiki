@@ -1,36 +1,71 @@
 # One-way API Documentation
 The following is a list of open sound control messages that can manipulate the soundboard into doing various things.
 
-## OSC Address Formats + Examples
-### How to target a tab currently on the soundboard
-**SOUNDBOARD ADDRESS FORMAT:**
+## Player OSC Message Commands
+Change volume.
+
+**ADDRESS**
 ```
-/castersoundboard/board/<tab-name>
+/castersoundboard/board/<tab-name>/player/<player-name>/modify/volume
 ```
-As an example, let's say use have a soundboard with multiple tabs open and you want to target a particular tab on it.
-
-
-![](http://i.imgur.com/dRJeNAKg.png)
-
-
-For the sake of example, let's say you wanna target the "Jar Jar Binks" tab. You would do that by using the following address in your OSC message:
+**VALUE (float)**
 ```
-/castersoundboard/board/Jar Jar binks
+<0.0 through 1.0>
 ```
+---
+Track position (percentage based)
 
 
-**PLAYER ADDRESS FORMAT:**
+**ADDRESS**
 ```
-/castersoundboard/board/<tab-name>/player/<player-name>
+/castersoundboard/board/<tab-name>/player/<player-name>/modify/track_position_percent
 ```
-
-To play a sound on a board you also need to target a particular player.
-
-
-![](http://i.imgur.com/7dEoITe.png)
-
-
-If you wanted to play the clip "What meesa saying" on player "W", you would need to target that player with the following address:
+**VALUE (float)**
 ```
-/castersoundboard/board/Jar Jar binks/player/W
+<0.0 through 1.0>
 ```
+---
+Play a sound from the beginning:
+
+**ADDRESS**
+```
+/castersoundboard/board/<tab-name>/player/<player-name>/modify/play_state/play
+```
+**VALUE (int)**
+```
+<0 or 1>
+```
+---
+Pause:
+
+**ADDRESS**
+```
+/castersoundboard/board/<tab-name>/player/<player-name>/modify/play_state/pause
+```
+**VALUE (int)**
+```
+<0 or 1>
+```
+---
+Play a sound from where you paused:
+
+**ADDRESS**
+```
+/castersoundboard/board/<tab-name>/player/<player-name>/modify/play_state/resume
+```
+**VALUE (int)**
+```
+<0 or 1>
+```
+---
+Stop a sound:
+
+**ADDRESS**
+```
+/castersoundboard/board/<tab-name>/player/<player-name>/modify/play_state/stop
+```
+**VALUE (int)**
+```
+<0 or 1>
+```
+---
