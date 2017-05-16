@@ -13,7 +13,7 @@ Change volume.
 <0.0 through 1.0>
 ```
 ---
-Track position (percentage based).
+Change track position (percentage based).
 
 
 **ADDRESS**
