@@ -126,10 +126,12 @@ Toggle looping a sound.
 ```
 ---
 
-~~~~~~~~~~~~~~~~~~
+
+
+
+
 
 ## Global OSC Message Commands (Outbound)
----
 Updates OSC client user interface component that toggles audio ducking.
 
 **ADDRESS**
@@ -152,8 +154,8 @@ Updates OSC client user interface component that displays the current tab name.
 <current-tab-name>
 ```
 ---
-## Player OSC Message Commands (Inbound)
-Change volume.
+## Player OSC Message Commands (Outbound)
+Updates OSC client user interface component that changes volume.
 
 **ADDRESS**
 ```
@@ -164,7 +166,7 @@ Change volume.
 <0.0 through 1.0>
 ```
 ---
-Change track position (percentage based).
+Updates OSC client user interface component that changes the track position (percentage based).
 
 
 **ADDRESS**
@@ -176,29 +178,7 @@ Change track position (percentage based).
 <0.0 through 1.0>
 ```
 ---
-Toggle between stopping and playing a sound clip from it's cued start time.
-
-**ADDRESS**
-```
-/cbp/<player-name>/m/p_s/play_stop
-```
-**VALUE (int)**
-```
-<1>
-```
----
-Toggle between pausing and playing a sound clip from where you left off. Track will start from cued start time if playing for the first time and after a clip has reached it's cued stop time.
-
-**ADDRESS**
-```
-/cbp/<player-name>/m/p_s/resume_pause
-```
-**VALUE (int)**
-```
-<1>
-```
----
-Toggle looping a sound.
+Updates OSC client user interface component that toggles looping a sound.
 
 **ADDRESS**
 ```
