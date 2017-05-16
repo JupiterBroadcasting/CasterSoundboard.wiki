@@ -40,9 +40,92 @@ Here's the manual for the iOS/Android App:
 https://hexler.net/pub/touchosc/touchosc-manual-v1-1.pdf
 
 ## Step 4: Creating a Layout
-Now that you know, more or less, how to use editor, I will show you how what UI elements to use and how to configure them to work with CasterSoundboard. It's **strongly** recommended that you read the documentation for the OSC two-way api, so you can more easily follow along with the next part of the guide:
+Now that you know, more or less, how to use the editor, I will show you what UI elements to use and how to configure them to work with CasterSoundboard. It's **strongly** recommended that you read the documentation for the OSC two-way api, so you can more easily follow along with the next part of the guide:
 
 https://github.com/JupiterBroadcasting/CasterSoundboard/wiki/OSC-Two-Way-API-Documentation
 
+## OSC Addresses
+Here is a screenshot to show you where to write all OSC addresses in the editor.
+![](http://i.imgur.com/NiURaAw.png)
+
 ### Controlling Playback Behavior
-In order to create buttons that 
+In order to create buttons that toggle a player's play-state on a soundboard, you need to add a **Push Button** in the editor, choose the **OSC** tab, then un-tick the checkbox named **auto** and write the following in the textbox that just became enabled.
+
+![](http://i.imgur.com/WRikCVs.png)
+
+***OSC ADDRESS***
+```
+/cbp/1/m/p_s/resume_pause
+```
+
+This will make the push button toggle between pausing and playing on the player that reacts to pressing **1** on the keyboard, otherwise, known as player 1.
+
+![](http://i.imgur.com/neduEZX.png)
+
+To control player **W**, for example, you would write:
+
+***OSC ADDRESS***
+```
+/cbp/W/m/p_s/resume_pause
+```
+
+To make player **W** toggle between stopping and playing from the beginning instead, you would write:
+
+***OSC ADDRESS***
+```
+/cbp/W/m/p_s/play_stop
+```
+Now simply repeat this process for each player on the soundboard. All player names are listed here for your convince:
+```
+1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
+Q | W | E | R | T | Y | U | I
+A | S | D | F | G | H | J | K
+Z | X | C | V | B | N | M | ,
+``` 
+From here on out, instead of referring to a particular player by name, I will simply write `<player-name>` to refer to any player name listed above. The previous commands would be written as:
+```
+/cbp/<player-name>/m/p_s/play_stop
+```
+and
+```
+/cbp/<player-name>/m/p_s/play_stop
+```
+Where you replace `<player-name>` with one of the player names:
+
+`<player-name>` *:*
+```
+1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
+Q | W | E | R | T | Y | U | I
+A | S | D | F | G | H | J | K
+Z | X | C | V | B | N | M | ,
+``` 
+
+### Controlling the volume
+To control the volume of a particular player, you need to add a fader to layout. It's recommend to use the **Fader H** component.
+
+
+**OSC address:**
+```
+/cbp/<player-name>/m/vol
+```
+Repeat for each volume slider on the rest of the players
+
+### Controlling Track Position
+To control the track position of a particular player, you need to add a fader to layout. It's recommend to use the **Fader V** component.
+
+
+**OSC address:**
+```
+/cbp/<player-name>/m/t_p_p
+```
+Repeat for each track bar on the rest of the players
+
+### Toggle Looping
+To turn looping on or off on a particular player, you need to add a **Toggle Button** to layout.
+
+
+**OSC address:**
+```
+/cbp/<player-name>/m/l_s
+```
+Repeat for each of the players
