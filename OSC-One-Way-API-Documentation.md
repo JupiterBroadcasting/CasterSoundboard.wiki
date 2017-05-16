@@ -1,4 +1,4 @@
-# One-way API Documentation
+# One-Way OSC API Documentation
 The following is a list of open sound control messages that can manipulate the soundboard into doing various things.
 
 ## Player OSC Message Commands
