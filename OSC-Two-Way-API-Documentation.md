@@ -12,12 +12,12 @@ Q | W | E | R | T | Y | U | I
 A | S | D | F | G | H | J | K
 Z | X | C | V | B | N | M | ,
 ```
-## Global OSC Message Commands
+## Global OSC Message Commands (Inbound)
 Kill **all** soundboards (stop all sounds).
 
 **ADDRESS**
 ```
-/castersoundboard/global/modify/all_play_states/stop
+/glo/m/all_p_s/stop
 ```
 **VALUE (int)**
 ```
@@ -28,7 +28,7 @@ Toggle audio ducking.
 
 **ADDRESS**
 ```
-/castersoundboard/global/modify/audio_ducking_state
+/glo/m/audio_d_s
 ```
 **VALUE (int)**
 ```
