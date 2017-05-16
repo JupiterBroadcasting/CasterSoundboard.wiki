@@ -80,8 +80,7 @@ Toggle looping a sound.
 <0 or 1>
 ```
 ---
-Kill ALL soundboards (stop all sounds).
-Stop a sound:
+Kill **all** soundboards (stop all sounds).
 
 **ADDRESS**
 ```
@@ -93,7 +92,6 @@ Stop a sound:
 ```
 ---
 Toggle audio ducking.
-Stop a sound:
 
 **ADDRESS**
 ```
