@@ -224,7 +224,7 @@ Finally, you need to start the OSC server in CasterSoundboard. In the top toolba
 
 ![](http://i.imgur.com/VuXKcpW.png) 
 
-Will be greeted with this dialog screen:
+You will be greeted with this dialog screen:
 
 ![](http://i.imgur.com/uE22s8g.png)
 
