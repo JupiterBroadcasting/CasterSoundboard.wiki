@@ -13,7 +13,7 @@ Change volume.
 <0.0 through 1.0>
 ```
 ---
-Track position (percentage based)
+Track position (percentage based).
 
 
 **ADDRESS**
@@ -25,7 +25,7 @@ Track position (percentage based)
 <0.0 through 1.0>
 ```
 ---
-Play a sound from the beginning:
+Play a sound from the beginning.
 
 **ADDRESS**
 ```
@@ -33,10 +33,10 @@ Play a sound from the beginning:
 ```
 **VALUE (int)**
 ```
-<0 or 1>
+<1>
 ```
 ---
-Pause:
+Pause.
 
 **ADDRESS**
 ```
@@ -44,10 +44,10 @@ Pause:
 ```
 **VALUE (int)**
 ```
-<0 or 1>
+<1>
 ```
 ---
-Play a sound from where you paused:
+Play a sound from where you paused.
 
 **ADDRESS**
 ```
@@ -55,14 +55,50 @@ Play a sound from where you paused:
 ```
 **VALUE (int)**
 ```
-<0 or 1>
+<1>
 ```
 ---
-Stop a sound:
+Stop a sound.
 
 **ADDRESS**
 ```
 /castersoundboard/board/<tab-name>/player/<player-name>/modify/play_state/stop
+```
+**VALUE (int)**
+```
+<1>
+```
+---
+Toggle looping a sound.
+Stop a sound:
+
+**ADDRESS**
+```
+/castersoundboard/board/<tab-name>/player/<player-name>/modify/loop_state
+```
+**VALUE (int)**
+```
+<0 or 1>
+```
+---
+Kill ALL soundboards (stop all sounds).
+Stop a sound:
+
+**ADDRESS**
+```
+/castersoundboard/global/modify/all_play_states/stop
+```
+**VALUE (int)**
+```
+<1>
+```
+---
+Toggle audio ducking.
+Stop a sound:
+
+**ADDRESS**
+```
+/castersoundboard/global/modify/audio_ducking_state
 ```
 **VALUE (int)**
 ```
