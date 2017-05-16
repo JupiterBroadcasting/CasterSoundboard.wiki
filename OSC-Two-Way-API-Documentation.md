@@ -1,5 +1,6 @@
-# One-Way OSC API Documentation
-The following is a list of open sound control messages that an OSC client can send to manipulate the soundboard into doing various things.
+# Two-Way OSC API Documentation
+The following is a list of open sound control messages that an OSC client can send to manipulate the soundboard into doing various things. Also, a list of open sound control messages tsent by CasterSoundboard to the OSC client.
+
 ## Definitions
 `<tab-name>`:= Name of **soundboard tab** open in CasterSoundboard.
 
