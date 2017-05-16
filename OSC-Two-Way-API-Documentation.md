@@ -35,7 +35,39 @@ Toggle audio ducking.
 <0 or 1>
 ```
 ---
+Switch to next tab.
 
+**ADDRESS**
+```
+/glo/m/current_tab/next
+```
+**VALUE (int)**
+```
+<1>
+```
+---
+Switch to previous tab.
+
+**ADDRESS**
+```
+/glo/m/current_tab/prev
+```
+**VALUE (int)**
+```
+<1>
+```
+---
+Make CasterSoundboard update/refresh the OSC client's user interface.
+
+**ADDRESS**
+```
+/glo/sync
+```
+**VALUE (int)**
+```
+<1>
+```
+---
 ## Player OSC Message Commands
 Change volume.
 
