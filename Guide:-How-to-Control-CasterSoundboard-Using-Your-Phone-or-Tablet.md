@@ -84,7 +84,7 @@ Z | X | C | V | B | N | M | ,
 ``` 
 From here on out, instead of referring to a particular player by name, I will simply write `<player-name>` to refer to any player name listed above. The previous commands would be written as:
 ```
-/cbp/<player-name>/m/p_s/play_stop
+/cbp/<player-name>/m/p_s/resume_pause
 ```
 and
 ```
