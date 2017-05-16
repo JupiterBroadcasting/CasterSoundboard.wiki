@@ -16,6 +16,30 @@ Z | X | C | V | B | N | M | ,
 * Tab names `<tab-name>` can have almost any character in them, even spaces, but you should avoid using "`/`" forward slashes since that character is reserved for the OSC message specification.
 * Please be aware if CasterSoundboard has more than one tab with the name open, the API will simply target the first tab from left to right with that name and ignore the others. (This behavior may change in the future).
 
+## Global OSC Message Commands
+Kill **all** soundboards (stop all sounds).
+
+**ADDRESS**
+```
+/castersoundboard/global/modify/all_play_states/stop
+```
+**VALUE (int)**
+```
+<1>
+```
+---
+Toggle audio ducking.
+
+**ADDRESS**
+```
+/castersoundboard/global/modify/audio_ducking_state
+```
+**VALUE (int)**
+```
+<0 or 1>
+```
+---
+
 ## Player OSC Message Commands
 Change volume.
 
@@ -89,28 +113,6 @@ Toggle looping a sound.
 **ADDRESS**
 ```
 /castersoundboard/board/<tab-name>/player/<player-name>/modify/loop_state
-```
-**VALUE (int)**
-```
-<0 or 1>
-```
----
-Kill **all** soundboards (stop all sounds).
-
-**ADDRESS**
-```
-/castersoundboard/global/modify/all_play_states/stop
-```
-**VALUE (int)**
-```
-<1>
-```
----
-Toggle audio ducking.
-
-**ADDRESS**
-```
-/castersoundboard/global/modify/audio_ducking_state
 ```
 **VALUE (int)**
 ```
