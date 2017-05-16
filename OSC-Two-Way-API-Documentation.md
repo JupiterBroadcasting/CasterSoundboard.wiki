@@ -189,3 +189,36 @@ Updates OSC client user interface component that toggles looping a sound.
 <0 or 1>
 ```
 ---
+Updates OSC client user interface component that displays the sound clip's track name.
+
+**ADDRESS**
+```
+/cbp/<player-name>/m/label/tr_name
+```
+**VALUE (string)**
+```
+<track-name>
+```
+---
+Updates OSC client user interface component that displays the sound clip's track position and time remaining. Time format is in minutes and seconds.
+
+**ADDRESS**
+```
+/cbp/<player-name>/m/label/time
+```
+**VALUE (string)**
+```
+<track-position-and-time-remaining>
+```
+---
+Updates OSC client user interface component that displays the player's current play state (playing, paused, or stopped).
+
+**ADDRESS**
+```
+/cbp/<player-name>/m/label/p_s
+```
+**VALUE (string)**
+```
+<"Playing" or "Paused" or "Stopped">
+```
+---
