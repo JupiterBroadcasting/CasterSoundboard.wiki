@@ -68,12 +68,12 @@ Make CasterSoundboard update/refresh the OSC client's user interface.
 <1>
 ```
 ---
-## Player OSC Message Commands
+## Player OSC Message Commands (Inbound)
 Change volume.
 
 **ADDRESS**
 ```
-/castersoundboard/board/<tab-name>/player/<player-name>/modify/volume
+/cbp/<player-name>/m/vol
 ```
 **VALUE (float)**
 ```
@@ -85,51 +85,29 @@ Change track position (percentage based).
 
 **ADDRESS**
 ```
-/castersoundboard/board/<tab-name>/player/<player-name>/modify/track_position_percent
+/cbp/<player-name>/m/t_p_p
 ```
 **VALUE (float)**
 ```
 <0.0 through 1.0>
 ```
 ---
-Play a sound from the beginning.
+Toggle between stopping and playing a sound clip from it's cued start time.
 
 **ADDRESS**
 ```
-/castersoundboard/board/<tab-name>/player/<player-name>/modify/play_state/play
+/cbp/<player-name>/m/p_s/play_stop
 ```
 **VALUE (int)**
 ```
 <1>
 ```
 ---
-Pause.
+Toggle between pausing and playing a sound clip from where you left off. Track will start from cued start time if playing for the first time and after a clip has reached it's cued stop time.
 
 **ADDRESS**
 ```
-/castersoundboard/board/<tab-name>/player/<player-name>/modify/play_state/pause
-```
-**VALUE (int)**
-```
-<1>
-```
----
-Play a sound from where you paused.
-
-**ADDRESS**
-```
-/castersoundboard/board/<tab-name>/player/<player-name>/modify/play_state/resume
-```
-**VALUE (int)**
-```
-<1>
-```
----
-Stop a sound.
-
-**ADDRESS**
-```
-/castersoundboard/board/<tab-name>/player/<player-name>/modify/play_state/stop
+/cbp/<player-name>/m/p_s/resume_pause
 ```
 **VALUE (int)**
 ```
@@ -140,7 +118,7 @@ Toggle looping a sound.
 
 **ADDRESS**
 ```
-/castersoundboard/board/<tab-name>/player/<player-name>/modify/loop_state
+/cbp/<player-name>/m/l_s
 ```
 **VALUE (int)**
 ```
