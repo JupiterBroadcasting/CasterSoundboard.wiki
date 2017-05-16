@@ -1,5 +1,20 @@
 # One-Way OSC API Documentation
 The following is a list of open sound control messages that can manipulate the soundboard into doing various things.
+## Definitions
+`<tab-name>`:= Name of **soundboard tab** open in CasterSoundboard.
+
+`<player-name>`:= Name of player on a selected **soundboard tab**.
+
+## Notes
+* All possible `<player-name>` names are:
+```
+1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
+Q | W | E | R | T | Y | U | I
+A | S | D | F | G | H | J | K
+Z | X | C | V | B | N | M | ,
+```
+* Tab names `<tab-name>` can have almost any character in them, even spaces, but you should avoid using "`/`" forward slashes since that character is reserved for the OSC message specification.
+* Please be aware if a board has more than one tab with the name name, the API will simply target the first tab from left to right with that name and ignore the others. (This behavior may change in the future).
 
 ## Player OSC Message Commands
 Change volume.
