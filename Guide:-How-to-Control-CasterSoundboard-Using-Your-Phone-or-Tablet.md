@@ -247,7 +247,7 @@ As you can see, it's a lot of work to create layouts, so wouldn't it be nice if 
 
 **Example Filenames**
 ```
-1280x800_some_due.touchosc
+1280x800_some_dude.touchosc
 ```
 ```
 iPhone6s_john_doe.touchosc
