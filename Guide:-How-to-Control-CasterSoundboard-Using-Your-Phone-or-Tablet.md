@@ -232,7 +232,7 @@ Under the section called **Outbound Traffic**, enter the **IP Address** of your 
 
 Under the **Inbound Traffic** section, CasterSoundboard's server IP address is listed to the left and it's **Port** number is listed on the right. The default is port 5051. Change the port number if port 5051 is already in use. Then start the server by pressing the start button.
 
-In the TouchOSC app under it's settings enter CasterSoundboard's IP and Port number.
+In the TouchOSC app, under it's settings, enter CasterSoundboard's IP and Port number.
 
 Once you have done all this, you should be able to control CasterSoundboard via the app.
 
