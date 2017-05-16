@@ -14,7 +14,7 @@ A | S | D | F | G | H | J | K
 Z | X | C | V | B | N | M | ,
 ```
 * Tab names `<tab-name>` can have almost any character in them, even spaces, but you should avoid using "`/`" forward slashes since that character is reserved for the OSC message specification.
-* Please be aware if CasterSoundboard has more than one tab with the name open, the API will simply target the first tab from left to right with that name and ignore the others. (This behavior may change in the future).
+* Please be aware if CasterSoundboard has more than one tab with the same name open, the API will simply target the first tab from left to right with that name and ignore the others. (This behavior may change in the future).
 
 ## Global OSC Message Commands
 Kill **all** soundboards (stop all sounds).
