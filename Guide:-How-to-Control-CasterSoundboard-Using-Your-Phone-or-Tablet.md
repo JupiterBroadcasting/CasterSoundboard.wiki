@@ -236,6 +236,11 @@ In the TouchOSC app, under it's settings, enter CasterSoundboard's IP and Port n
 
 Once you have done all this, you should be able to control CasterSoundboard via the app.
 
+Here is an example I made for a Galaxy Tab 4 (10.1 inch) tablet:
+![](http://i.imgur.com/dYkPsqB.png)
+
+You can find this layout in the repo.
+
 ## Final Remarks
 
 As you can see, it's a lot of work to create layouts, so wouldn't it be nice if a layout already existed for your device? If you would like to contribute a layout, please make a pull request with your layout placed in the **TouchOSC-Layouts** folder of the repository. Please name the layout according to the device it's for or the screen resolution it's designed work with, followed by your name or some nick-name.
