@@ -3,6 +3,8 @@ The following is a list of open sound control messages that an OSC client can se
 
 ## Definitions
 `<player-name>`:= Name of player on the **currently** selected and active **soundboard tab**.
+**Inbound** := Any OSC commands sent **TO** CasterSoundboard **FROM** an OSC client.
+**Outbound** := Any OSC commands sent **FROM** CasterSoundboard **TO** an OSC client.
 
 ## Notes
 * All possible `<player-name>` names are:
