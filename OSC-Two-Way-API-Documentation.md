@@ -2,9 +2,7 @@
 The following is a list of open sound control messages that an OSC client can send to manipulate the soundboard into doing various things. Also, a list of open sound control messages sent by CasterSoundboard to the update OSC client.
 
 ## Definitions
-`<tab-name>`:= Name of **soundboard tab** open in CasterSoundboard.
-
-`<player-name>`:= Name of player on a selected **soundboard tab**.
+`<player-name>`:= Name of player on the **currently** selected **soundboard tab**.
 
 ## Notes
 * All possible `<player-name>` names are:
