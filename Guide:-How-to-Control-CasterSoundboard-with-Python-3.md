@@ -42,5 +42,6 @@ python3
 ## Further information
 You should now be up and running! Check out the following pages for more information:
 * [API overview](Open-Sound-Control-APIs)
+* [API quick reference](OSC-API-Quick-Reference)
 * [one-way commmands](OSC-One-Way-API-Documentation)
 * [two-way commmands](OSC-Two-Way-API-Documentation)
