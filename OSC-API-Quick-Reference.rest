@@ -38,7 +38,7 @@ Player OSC Message Commands
 Two-Way OSC address reference
 =============================
 
-Global OSC Message Commands (Inbound)
+Global OSC Message Commands (OSC Client → CasterSoundboard)
 -------------------------------------
 +-------------------------+------------+----------+
 | Address                 | Value type | Value    |
@@ -55,7 +55,7 @@ Global OSC Message Commands (Inbound)
 +-------------------------+------------+----------+
 
 
-Player OSC Message Commands (Inbound)
+Player OSC Message Commands (OSC Client → CasterSoundboard)
 -------------------------------------
 +---------------------------------------+------------+-------------------+
 | Address                               | Value type | Value             |
@@ -72,7 +72,7 @@ Player OSC Message Commands (Inbound)
 +---------------------------------------+------------+-------------------+
 
 
-Global OSC Message Commands (Outbound)
+Global OSC Message Commands (CasterSoundboard → OSC Client)
 --------------------------------------
 +-----------------------+------------+--------------------+
 | Address               | Value type | Value              |
@@ -83,7 +83,7 @@ Global OSC Message Commands (Outbound)
 +-----------------------+------------+--------------------+
 
 
-Player OSC Message Commands (Outbound)
+Player OSC Message Commands (CasterSoundboard → OSC Client)
 --------------------------------------
 +-------------------------------------+------------+--------------------------------------+
 | Address                             | Value type | Value                                |
