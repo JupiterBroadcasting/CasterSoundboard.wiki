@@ -39,6 +39,72 @@ python3
 
 \** It doesn't really matter when you do this step, as long as you do it before trying to talk OSC to CasterSoundboard! 
 
+## Example script using two-way communication
+This script is from a [gist](https://gist.github.com/maelstrom59/9d2c077d4b50052af0d638f0ac19f1d0), the raw text can be [downloaded here](https://gist.githubusercontent.com/maelstrom59/9d2c077d4b50052af0d638f0ac19f1d0/raw/6c225d9d117801a9610ff9258880bd8c2bac6462/csb_osc_comms.py).
+
+For this to work, you'll need to set the `Outbound Traffic` client IP address to `127.0.0.1` in the OSC settings dialog in CasterSoundboard.
+Save the script as a Python file like `csb_osc_comms.py` then run it with `python3 csb_osc_comms.py`.
+When running, it will print any OSC message sent by CasterSoundoard as well as send a start/stop command to an associated player when you press a key on your keyboard. Send a `.` to quit the program.
+
+```python
+#!/usr/bin/env python3
+import threading
+from sys import exit
+
+from pythonosc import dispatcher
+from pythonosc import osc_server
+from pythonosc import udp_client
+
+
+def global_information(addr, val):
+    addr = addr.split('/')
+
+    if addr[3] == 'audio_d_s':
+        print('Global: Duck state = {}'.format(bool(val)))
+    elif addr[3] == 'label':
+        if addr[4] == 'tab_name':
+            print('Global: Tab name = {}'.format(val))
+
+
+def player_information(addr, val):
+    addr = addr.split('/')
+    key = addr[2]
+
+    if addr[4] == 'vol':
+        print('{}: Volume = {:.2f}%'.format(key, val*100))
+    elif addr[4] == 't_p_p':
+        print('{}: Track position = {:.2f}%'.format(key, val*100))
+    elif addr[4] == 'l_s':
+        print('{}: Set to loop = {}'.format(key, bool(val)))
+    elif addr[4] == 'label':
+        if addr[5] == 'tr_name':
+            print('{}: Track name = {}'.format(key, val))
+        elif addr[5] == 'time':
+            print('{}: Track position = {}'.format(key, val))
+        elif addr[5] == 'p_s':
+            print('{}: Play state = {}'.format(key, val))
+
+
+dispatcher = dispatcher.Dispatcher()
+dispatcher.map('/glo/*', global_information)
+dispatcher.map('/cbp/*', player_information)
+
+server = osc_server.ThreadingOSCUDPServer(('127.0.0.1', 9000), dispatcher)
+server_thread = threading.Thread(target=server.serve_forever)
+server_thread.daemon = True
+server_thread.start()
+
+client = udp_client.SimpleUDPClient('127.0.0.1', 5051)
+
+
+while True:
+    command = input('Press a key to start/stop ("." to exit)...\n')
+    if command == '.':
+        exit()
+    else:
+        client.send_message('/cbp/{}/m/p_s/play_stop'.format(command), 1)
+```
+
 ## Further information
 You should now be up and running! Check out the following pages for more information:
 * [API overview](Open-Sound-Control-APIs)
